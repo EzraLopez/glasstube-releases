@@ -3,6 +3,14 @@
     <channel>
         <title>GlassTube</title>
         <item>
+            <title>0.1.136</title>
+            <pubDate>Fri, 18 Dec 2026 19:24:09 GMT</pubDate>
+            <sparkle:version>227</sparkle:version>
+            <sparkle:shortVersionString>0.1.136</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/EzraLopez/glasstube-releases/releases/download/v0.1.136/GlassTube-0.1.136.dmg" sparkle:edSignature="z7Rs1ph9EASlSEDEdFGtaDanJrNjTbbEhh/8ix+eEnN5G4+18P9FPeVQDTD/5B8IVTRwtPJVqrvZqmzr/liRBw==" length="7027338" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.1.135</title>
             <pubDate>Fri, 18 Dec 2026 09:07:41 GMT</pubDate>
             <sparkle:version>226</sparkle:version>
