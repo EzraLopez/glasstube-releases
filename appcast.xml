@@ -3,6 +3,22 @@
     <channel>
         <title>GlassTube</title>
         <item>
+            <title>0.1.151</title>
+            <pubDate>Thu, 24 Dec 2026 12:05:20 GMT</pubDate>
+            <sparkle:version>243</sparkle:version>
+            <sparkle:shortVersionString>0.1.151</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Search is easier to leave, and YouTube and YouTube Music each keep their own.
+- YouTube and YouTube Music no longer share a search: each keeps its words, filters and results.
+- A Back button beside the search field returns to all the categories. The ✕ in the field and ⌘[ do too.
+- Esc works in Search: it drops what you're typing first, then goes back to the categories.
+- A mood opened in Explore no longer shows up in Search.
+- Live chat opens at the newest message, also when one is pinned above it, and Newest Messages goes away once you're there.
+- What's new lists every change, and a long list scrolls.
+- VoiceOver and other accessibility tools find the YouTube / Music switch where it is, instead of over the whole sidebar.]]></description>
+            <enclosure url="https://github.com/EzraLopez/glasstube-releases/releases/download/v0.1.151/GlassTube-0.1.151.dmg" sparkle:edSignature="2rNM5ffQRIRkU6XnCgt9kg2vYR/QJEoRqds/coFJHBeFphRYQCEUScD3xcwDBrRo2yUK3GnDGhmyPkTlMKhvDA==" length="8127333" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.1.150</title>
             <pubDate>Thu, 24 Dec 2026 08:05:33 GMT</pubDate>
             <sparkle:version>242</sparkle:version>
