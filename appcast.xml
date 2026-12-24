@@ -3,6 +3,22 @@
     <channel>
         <title>GlassTube</title>
         <item>
+            <title>0.1.150</title>
+            <pubDate>Thu, 24 Dec 2026 08:05:33 GMT</pubDate>
+            <sparkle:version>242</sparkle:version>
+            <sparkle:shortVersionString>0.1.150</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Search is easier to read, with a picture for every mood and genre.
+- Every mood and genre in YouTube Music has its own icon, in Search and in Explore.
+- Names are readable on pale tiles, and icons are no longer cut off.
+- The search field has a clear outline, turns red while you type, and shows its shortcut, ⌘K.
+- Recent searches no longer leave a blank gap below them.
+- The queue no longer has a stray line across the middle.
+- Search's Channels chip is no longer cut off in small windows.
+- Live chat keeps up with new messages while another window covers it.]]></description>
+            <enclosure url="https://github.com/EzraLopez/glasstube-releases/releases/download/v0.1.150/GlassTube-0.1.150.dmg" sparkle:edSignature="FPR0fY3I2hVWRfFmhIdJ9m82X346uZavAKA1CezyvevYhnKNUcvfOJyPM1WK9xCiCLFXf7oRzOou3JZ/IYI8Cg==" length="8105946" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.1.149</title>
             <pubDate>Thu, 24 Dec 2026 01:10:11 GMT</pubDate>
             <sparkle:version>241</sparkle:version>
