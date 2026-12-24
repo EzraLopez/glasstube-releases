@@ -3,6 +3,19 @@
     <channel>
         <title>GlassTube</title>
         <item>
+            <title>0.1.152</title>
+            <pubDate>Thu, 24 Dec 2026 20:22:15 GMT</pubDate>
+            <sparkle:version>244</sparkle:version>
+            <sparkle:shortVersionString>0.1.152</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Choose light or dark, and softer reds in dark mode.
+- Settings has a Theme choice: System, Light or Dark.
+- The reds in dark mode are deeper, so they no longer glare.
+- In dark mode, Subscribe, View replies and the chosen side of the YouTube / Music switch are white, so they're easier to read.
+- A channel's page lines up with its videos again in a small window.]]></description>
+            <enclosure url="https://github.com/EzraLopez/glasstube-releases/releases/download/v0.1.152/GlassTube-0.1.152.dmg" sparkle:edSignature="EY3BZSuzqy9GHqFujncozgcIH2Ghl4yPvTvu9gbFU7fMs5ola5Mta9QdWZ+BkqL6S1jG87qo3Hqj/0znVysjCg==" length="8151752" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.1.151</title>
             <pubDate>Thu, 24 Dec 2026 12:05:20 GMT</pubDate>
             <sparkle:version>243</sparkle:version>
