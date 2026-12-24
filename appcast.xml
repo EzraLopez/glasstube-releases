@@ -3,6 +3,21 @@
     <channel>
         <title>GlassTube</title>
         <item>
+            <title>0.1.149</title>
+            <pubDate>Thu, 24 Dec 2026 01:10:11 GMT</pubDate>
+            <sparkle:version>241</sparkle:version>
+            <sparkle:shortVersionString>0.1.149</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Updates now arrive quietly and tell you what changed.
+
+- GlassTube downloads updates in the background and shows a pill in the sidebar when one is ready.
+- The pill opens a card with what's new, and a button to restart.
+- After This Video restarts when what's playing ends, then plays the next one.
+- Important fixes also show a banner at the top of the page.
+- Settings has a switch for downloading updates automatically.]]></description>
+            <enclosure url="https://github.com/EzraLopez/glasstube-releases/releases/download/v0.1.149/GlassTube-0.1.149.dmg" sparkle:edSignature="nkfWsSDtKxPkzxzjEXuWTNE5c37j67O+Jo4s1l2c1TPP0MYFUFs48LvbZTgsihVn+c+wHdfSrvomY1E/aliVCw==" length="8084403" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.1.148</title>
             <pubDate>Wed, 23 Dec 2026 22:52:25 GMT</pubDate>
             <sparkle:version>240</sparkle:version>
