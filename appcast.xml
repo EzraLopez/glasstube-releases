@@ -3,6 +3,20 @@
     <channel>
         <title>GlassTube</title>
         <item>
+            <title>0.1.155</title>
+            <pubDate>Fri, 25 Dec 2026 11:29:12 GMT</pubDate>
+            <sparkle:version>248</sparkle:version>
+            <sparkle:shortVersionString>0.1.155</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Start on Home and pick up where you paused.
+- After a full quit, GlassTube opens on Home or Music Home, depending on which service you used last. Your queue and playback position stay in Now Playing, ready when you press Play.
+- Full screen stays open when autoplay or Next switches between native videos.
+- When a video needs the signed-out embedded player, GlassTube now explains why YouTube Premium benefits may be unavailable.
+
+Validation covered playback and read-only account views. Posting chat, saving playlist edits and changing watch history settings were not tested.]]></description>
+            <enclosure url="https://github.com/EzraLopez/glasstube-releases/releases/download/v0.1.155/GlassTube-0.1.155.dmg" sparkle:edSignature="O22V271mUAiSVWpDsib9kGZqyGgLnn6StqGSfFzEWy1isiGivNyMCODPYHKl20TE6yCbBwUrFEJpsnqJNIxzBg==" length="8153361" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.1.154</title>
             <pubDate>Fri, 25 Dec 2026 03:59:51 GMT</pubDate>
             <sparkle:version>246</sparkle:version>
