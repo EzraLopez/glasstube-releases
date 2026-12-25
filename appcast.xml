@@ -3,6 +3,19 @@
     <channel>
         <title>GlassTube</title>
         <item>
+            <title>0.1.156</title>
+            <pubDate>Fri, 25 Dec 2026 12:05:50 GMT</pubDate>
+            <sparkle:version>250</sparkle:version>
+            <sparkle:shortVersionString>0.1.156</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[YouTube Music checks your sign-in before switching players.
+- If native playback fails while you’re signed in, GlassTube now checks that YouTube Music’s web player is signed in too. This fixes a case where Premium listeners could hear ads when the next track started.
+- GlassTube tries to reconnect once. If it can’t, the track stays paused and full screen closes so you can see Sign In Again. Press Play after signing in to resume.
+
+Validation included a disconnected Music session and simulated recovery. We didn’t test recovery with a live Premium account, post chat messages, save playlist edits or change history settings.]]></description>
+            <enclosure url="https://github.com/EzraLopez/glasstube-releases/releases/download/v0.1.156/GlassTube-0.1.156.dmg" sparkle:edSignature="+pekoIun4mied7EuEdvI3KAEjdss0w4+AJ1+Y2lfWngyBqsySZIK86HoiaMxtfdQDjbe9RQUolTX4I47cqO3AQ==" length="8175617" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.1.155</title>
             <pubDate>Fri, 25 Dec 2026 11:29:12 GMT</pubDate>
             <sparkle:version>248</sparkle:version>
