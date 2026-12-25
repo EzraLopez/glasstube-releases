@@ -3,6 +3,19 @@
     <channel>
         <title>GlassTube</title>
         <item>
+            <title>0.1.154</title>
+            <pubDate>Fri, 25 Dec 2026 03:59:51 GMT</pubDate>
+            <sparkle:version>246</sparkle:version>
+            <sparkle:shortVersionString>0.1.154</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Pages stay in place while they load.
+- Home no longer slides under the sidebar while it's loading, and its title stays visible.
+- Opening a playlist, an album or Search in a small window no longer pushes everything up until it loads.
+- Leaving a playlist or channel before it finishes loading works: it no longer stays on screen, or pops up later over where you went.
+- Clicking a tab in the sidebar keeps the quiet grey selection, as the other rows do.]]></description>
+            <enclosure url="https://github.com/EzraLopez/glasstube-releases/releases/download/v0.1.154/GlassTube-0.1.154.dmg" sparkle:edSignature="yzTBHAQH/EVAbWlA8T8mqu9NxaSMPa6NbatP3XVWtwWhxqQIWDcU69WsyR3DPShvfizeulaXKKbrL359r5WkCw==" length="8157215" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.1.153</title>
             <pubDate>Thu, 24 Dec 2026 23:26:11 GMT</pubDate>
             <sparkle:version>245</sparkle:version>
