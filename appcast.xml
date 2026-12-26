@@ -3,6 +3,23 @@
     <channel>
         <title>GlassTube</title>
         <item>
+            <title>0.1.157</title>
+            <pubDate>Sat, 26 Dec 2026 15:15:45 GMT</pubDate>
+            <sparkle:version>276</sparkle:version>
+            <sparkle:shortVersionString>0.1.157</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Find a track in a long set and get back to your full Music feed with one click.
+
+- Turn on Highlight tracklist comments in Settings → Labs to bring a timestamped tracklist to the top of the comments. Expand it and click a timestamp to jump to a track.
+- Music Home now starts with All. Choose it to clear any filter. Switching filters no longer lets an earlier response replace your selection, and fixes address gaps and clipped cards. Podcasts now shows episodes that were missing.
+- Music controls now follow the video on screen when the web player switches between tracks.
+- GlassTube retries native playback for more songs and videos before switching players. If it needs to switch, the watch page explains what happened in plain language.
+- Sign-in finishes with a single spinner. If an account change reloads a paused video, it keeps your place and stays paused.
+
+All 415 automated tests passed. We also checked Podcasts, Workout and All on Music Home. Live Premium playback and account switching were not verified in this build.]]></description>
+            <enclosure url="https://github.com/EzraLopez/glasstube-releases/releases/download/v0.1.157/GlassTube-0.1.157.dmg" sparkle:edSignature="dQuEXA4lHG+lfoCuUogtSr6bgvL69mUhMhqG/lfKqEVAtkAbe6uLFqaZ21LFzsrWtJDSIQRebRhJ1v7d68L6Dg==" length="8294767" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.1.156</title>
             <pubDate>Fri, 25 Dec 2026 12:05:50 GMT</pubDate>
             <sparkle:version>250</sparkle:version>
